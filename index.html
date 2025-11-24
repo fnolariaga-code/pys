@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>PyS - Pastas Artesanales</title>
+    <meta name="description" content="Pastas frescas artesanales, catering para eventos y candy bar en Córdoba. Ravioles, sorrentinos, fideos y empanadas con calidad casera.">
+
+    <link rel="canonical" href="https://tudominio.com/">
+    <meta property="og:title" content="PyS - Pastas Artesanales">
+    <meta property="og:description" content="Pastas frescas artesanales y servicios de catering en Córdoba.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tudominio.com/">
+    <meta property="og:image" content="https://tudominio.com/images/og-pys.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="images/favicon.ico">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+
+<!-- FUENTES -->
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- ESTILO -->
+    <link rel="stylesheet" href="styles/style.css">
+
+    <!-- VIDEO DE FONDO -->
+    <link rel="preload" as="video" href="multimedia/Videito de fondo.mp4" type="video/mp4">
+
+</head>
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <div class="logo-area">
+                <img src="multimedia/logo.png" alt="Logo PyS" width="60" height="60">
+                <h1><strong>PyS</strong> Pastas Artesanales & Catering</h1>
+            </div>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+            </button>
+
+<nav class="nav" id="navMenu">
+    <ul class="nav-list">
+        <li><a href="#pastas">Pastas</a></li>
+        <li><a href="#catering">Catering</a></li>
+        <li><a href="#candybar">Candy Bar</a></li>
+        <li><a href="#empanadas">Empanadas</a></li>
+        <li><a href="#pastas-especiales">Especiales</a></li> 
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+    </ul>
+</nav>
+
+        </div>
+    </header>
+<!-- FIN HEADER -->
+
+
+    <section class="hero" id="inicio" aria-label="Presentación PyS">
+        <video class="hero-video" autoplay muted loop playsinline poster="images/hero-poster.jpg">
+            <source src="multimedia/Videito de fondo.mp4" type="video/mp4">
+            <source src="multimedia/Videito de fondo - copia.webm" type="video/webm">
+            Tu navegador no soporta video HTML5.
+        </video>
+        <div class="hero-overlay"></div>
+
+        <div class="container hero-content fade-in">
+            <h1>Sabores que unen, calidad que se disfruta</h1>
+            <p class="lead">Pastas frescas hechas a mano: ravioles, sorrentinos, fideos y empanadas. Catering y candy bar para tus eventos.</p>
+            <div class="cta">
+                <a class="btn primary" href="#pastas">Ver Pastas</a>
+                <a class="btn outline" href="#contacto">Consultar Catering</a>
+            </div>
+        </div>
+    </section>
+
+<!-- PASTAS -->
+    <main id="contenido" class="container main-content" role="main">
+        <section id="pastas" class="section">
+            <div class="section-head fade-up">
+                <h2>🍝 Pastas frescas</h2>
+                <p class="muted">Elaboradas artesanalmente con ingredientes seleccionados.</p>
+            </div>
+
+            <div class="cards">
+                <article class="card reveal">
+                    <img src="multimedia/Ravioles.png" alt="Ravioles artesanales" loading="lazy" width="560" height="360">
+                    <div class="card-body">
+                        <h3>Ravioles</h3>
+                        <p>Rellenos: carne, ricota y nuez, verdura.</p>
+                        <div class="card-foot">
+                            <span class="price">ARS / kg</span>
+                            <a class="btn small primary" href="https://wa.me/5493515909541?text=Hola%20PyS%20quiero%20pedir%20ravioles">Pedir</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card reveal">
+                    <img src="multimedia/Sorrentinos pys.png" alt="Sorrentinos artesanales" loading="lazy" width="560" height="360">
+                    <div class="card-body">
+                        <h3>Sorrentinos</h3>
+                        <p>Rellenos clásicos y combinaciones gourmet.</p>
+                        <div class="card-foot">
+                            <span class="price">ARS / kg</span>
+                            <a class="btn small primary" href="https://wa.me/5493515909541?text=Hola%20PyS%20quiero%20pedir%20sorrentinos">Pedir</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card reveal">
+                    <img src="multimedia/fideos de colores.jpeg" alt="Fideos frescos" loading="lazy" width="560" height="360">
+                    <div class="card-body">
+                        <h3>Fideos</h3>
+                        <p>Espaguetis, tagliatelle y más.</p>
+                        <div class="card-foot">
+                            <span class="price">ARS / kg</span>
+                            <a class="btn small primary" href="https://wa.me/5493515909541?text=Hola%20PyS%20quiero%20pedir%20fideos">Pedir</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- CATERING -->
+        <section id="catering" class="section alt-bg">
+            <div class="section-head fade-up">
+                <h2>🎉 Catering para eventos</h2>
+                <p class="muted">Menús personalizados para cumpleaños, casamientos y reuniones.</p>
+            </div>
+
+            <div class="features">
+                <div class="feature reveal">
+                    <h3>Menú clásico</h3>
+                    <p>Pata flambeada, sandwichs de miga, variedades de salsa, empanadas y pizzetas</p>
+                </div>
+                <div class="feature reveal">
+                    <h3>Gourmet</h3>
+                    <p>Rellenos especiales, tablas y finger food.</p>
+                </div>
+                <div class="feature reveal">
+                    <h3>Veggie</h3>
+                    <p>Opciones vegetarianas y veganas.</p>
+                </div>
+            </div>
+
+            <div class="cta-center">
+                <a class="btn primary" href="#contacto">Pedir presupuesto</a>
+            </div>
+        </section>
+
+<!-- CANDY BAR -->
+        <section id="candybar" class="section">
+            <div class="section-head fade-up">
+                <h2>🍬 Candy bar</h2>
+                <p class="muted">Mesas dulces decoradas y personalizadas.</p>
+            </div>
+
+            <div class="cards">
+                <article class="card reveal">
+                    <img src="multimedia/candy bar.jpeg" alt="Candy bar decorado" loading="lazy" width="560" height="360">
+                    <div class="card-body">
+                        <h3>Clásico</h3>
+                        <p>Cookies, alfajores y mini tortas.</p>
+                    </div>
+                </article>
+                <article class="card reveal">
+                    <img src="multimedia/candy bar gourmet.png" alt="Candy bar gourmet" loading="lazy" width="560" height="360">
+                    <div class="card-body">
+                        <h3>Gourmet</h3>
+                        <p>Shots, macarons y tartaletas.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- EMPANADAS -->
+        <section id="empanadas" class="section alt-bg">
+            <div class="section-head fade-up">
+                <h2>🥟 Empanadas</h2>
+                <p class="muted">Horneadas, rellenos tradicionales y especiales.</p>
+            </div>
+
+            <div class="cards">
+                <article class="card reveal">
+                    <img src="multimedia/empanadas vacio.jpg" alt="Empanadas de vacío desmenuzado" loading="lazy" width="560" height="360">
+                    <div class="card-body">
+                        <h3>Especiales vacío</h3>
+                        <p>Especialidad PyS, vacío desmenuzado con cebolla, y huevo.</p>
+                        <div class="card-foot">
+                            <span class="price">ARS / docena</span>
+                            <a class="btn small primary" href="https://wa.me/5493515909541?text=Hola%20PyS%20quiero%20pedir%20empanadas%20de%20vacío%20desmenuzado">Pedir</a>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="card reveal">
+                    <img src="multimedia/empanadas de pollo.jpeg" alt="Empanadas de pollo" loading="lazy" width="560" height="360">
+                    <div class="card-body">
+                        <h3>Pollo</h3>
+                        <p>Jugosas con morrón y condimentos caseros.</p>
+                        <div class="card-foot">
+                            <span class="price">ARS / docena</span>
+                            <a class="btn small primary" href="https://wa.me/5493515909541?text=Hola%20PyS%20quiero%20pedir%20empanadas%20de%20pollo">Pedir</a>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="card reveal">
+                    <img src="multimedia/empanadas veggie.jpeg" alt="Empanadas vegetarianas" loading="lazy" width="560" height="360">
+                    <div class="card-body">
+                        <h3>Vegetarianas</h3>
+                        <p>Verduras frescas y queso suave.</p>
+                        <div class="card-foot">
+                            <span class="price">ARS / docena</span>
+                            <a class="btn small primary" href="https://wa.me/5493515909541?text=Hola%20PyS%20quiero%20pedir%20empanadas%20veggie">Pedir</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- PIZZAS -->
+        <section id="pizzas" class="section">
+            <div class="section-head fade-up">
+                <h2>🍕 Pizzas Caseras</h2>
+                <p class="muted">Masa artesanal, ingredientes frescos y el sabor único de PyS.</p>
+            </div>
+
+            <div class="cards">
+                <article class="card reveal">
+                    <img src="multimedia/pizza mozzarella.jpeg" alt="Pizza de muzzarella" loading="lazy" width="560" height="560">
+                    <div class="card-body">
+                        <h3>Muzzarella</h3>
+                        <p>Clásica con salsa casera y abundante queso.</p>
+                        <div class="card-foot">
+                            <span class="price">ARS / unidad</span>
+                            <a class="btn small primary" href="https://wa.me/5493515909541?text=Hola%20PyS%20quiero%20pedir%20pizza%20muzzarella">Pedir</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card reveal">
+                    <img src="multimedia/pizza napolitana.jpeg" alt="Pizza napolitana" loading="lazy" width="560" height="560">
+                    <div class="card-body">
+                        <h3>Napolitana</h3>
+                        <p>Con rodajas de tomate fresco y orégano.</p>
+                        <div class="card-foot">
+                            <span class="price">ARS / unidad</span>
+                            <a class="btn small primary" href="https://wa.me/5493515909541?text=Hola%20PyS%20quiero%20pedir%20pizza%20napolitana">Pedir</a>
+                        </div>
+                    </div>
+                </article>
+                </div>
+        </section>
+
+        <!-- CANELONES Y PASTAS ESPECIALES -->
+        <section id="pastas-especiales" class="section alt-bg">
+    <div class="container">
+        <div class="section-head fade-up">
+            <h2>🍜 Canelones & Pastas Especiales</h2>
+            <p class="muted">Recetas únicas, rellenos gourmet y sabores que sorprenden.</p>
+        </div>
+
+        <div class="cards">
+            <article class="card reveal">
+                <img src="multimedia/canelones de carne.jpeg" alt="Canelones de carne" loading="lazy" width="560" height="360">
+                <div class="card-body">
+                    <h3>Canelones de Carne</h3>
+                    <p>Rellenos con carne especiada y salsa casera.</p>
+                    <div class="card-foot">
+                        <span class="price">ARS / docena</span>
+                        <a class="btn small primary" href="https://wa.me/5493515909541?text=Hola%20PyS%20quiero%20pedir%20canelones%20de%20carne">Pedir</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card reveal">
+                <img src="multimedia/canelones de verduras.jpeg" alt="Canelones de verdura" loading="lazy" width="560" height="360">
+                <div class="card-body">
+                    <h3>Canelones de Verdura</h3>
+                    <p>Espinaca, ricota y nuez, con salsa blanca.</p>
+                    <div class="card-foot">
+                        <span class="price">ARS / docena</span>
+                        <a class="btn small primary" href="https://wa.me/5493515909541?text=Hola%20PyS%20quiero%20pedir%20canelones%20de%20verdura">Pedir</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card reveal">
+                <img src="multimedia/calzone napolitano.jpeg" alt="Pastas gourmet" loading="lazy" width="560" height="360">
+                <div class="card-body">
+                    <h3>Pastas Gourmet</h3>
+                    <p>Calzone napoletano con rellenos especiales.</p>
+                    <div class="card-foot">
+                        <span class="price">ARS / kg</span>
+                        <a class="btn small primary" href="https://wa.me/5493515909541?text=Hola%20PyS%20quiero%20pedir%20pastas%20gourmet">Pedir</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- GALERIA -->
+        <section id="galeria" class="section alt-bg">
+            <div class="section-head fade-up">
+                <h2>📸 Galería</h2>
+                <p class="muted">Un vistazo a nuestros productos y eventos.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <img src="multimedia/sorrentinos.jpeg" alt="Pastas frescas" loading="lazy" width="560" height="200">
+                <img src="multimedia/trabajando.jpeg" alt="Equipo trabajando" loading="lazy" width="560" height="200">
+                <img src="multimedia/catering clasico.jpeg" alt="catering clasico" loading="lazy" width="560" height="200">
+                <img src="multimedia/catering veggie.jpeg" alt="Catering Veggie" loading="lazy" width="560" height="200">
+                <img src="multimedia/maquina de fideos.jpeg" alt="Maquinas" loading="lazy" width="560" height="200">
+                <img src="multimedia/fideos.avif" alt="Evento con servicio PyS" loading="lazy" width="560" height="200">
+            </div>
+        </section>
+
+       <section id="testimonios" class="section alt-bg">
+    <div class="container">
+        <div class="section-head fade-up">
+            <h2>⭐️ Clientes Satisfechos</h2>
+            <p class="muted">La prueba de nuestra pasión por la calidad.</p>
+        </div>
+        
+        <div class="slider">
+            
+            <div class="slide active">
+                <blockquote class="testimonial-quote">
+                    "Las pastas son increíbles, como hechas en casa. La ricota y nuez es un viaje de ida. ¡Siempre a tiempo con el delivery!"
+                </blockquote>
+                <cite class="testimonial-cite">
+                    <span class="name">María G.</span>, <span>Cliente habitual</span>
+                </cite>
+            </div>
+            
+            <div class="slide">
+                <blockquote class="testimonial-quote">
+                    "Contratamos el catering para un cumpleaños de 50 personas y salió todo perfecto. La pata flambeada con sus salsas son de lo mejor que probé."
+                </blockquote>
+                <cite class="testimonial-cite">
+                    <span class="name">Juan P.</span>, <span>Organizador de eventos</span>
+                </cite>
+            </div>
+            
+            <div class="slide">
+                <blockquote class="testimonial-quote">
+                    "El candy bar fue un éxito rotundo. Toda la pastelería estaban frescas y la decoración personalizada es de muy alto nivel."
+                </blockquote>
+                <cite class="testimonial-cite">
+                    <span class="name">Laura R.</span>, <span>Madre y clienta</span>
+                </cite>
+            </div>
+            
+             <div class="slide">
+                <blockquote class="testimonial-quote">
+                    "Las empanadas de vacío son, por lejos, las mejores de Córdoba. Se nota el esfuerzo artesanal en la masa y en el relleno. ¡Felicidades al equipo!"
+                </blockquote>
+                <cite class="testimonial-cite">
+                    <span class="name">Roberto C.</span>, <span>Amante de las carnes</span>
+                </cite>
+            </div>
+            
+        </div>
+        
+        <div class="slider-dots">
+            </div>
+    </div>
+</section>
+
+        <section id="nosotros" class="section alt-bg">
+            <div class="section-head fade-up">
+                <h2>🧑‍🍳 Sobre Nosotros</h2>
+                <p class="muted">Nuestra historia y pasión por la cocina artesanal.</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <p>En <strong>PyS</strong> creemos que la comida une a las personas. Desde nuestros inicios en Córdoba, elaboramos pastas frescas, empanadas y servicios de catering con ingredientes seleccionados y recetas familiares.</p>
+                    <p>Nos apasiona brindar calidad y calidez en cada evento, desde un cumpleaños íntimo hasta un casamiento. Nuestro equipo trabaja con dedicación para que cada cliente disfrute de sabores auténticos y momentos inolvidables.</p>
+                </div>
+                <div class="about-image reveal">
+                    <img src="multimedia/equipo.avif" alt="Equipo PyS" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="section">
+            <div class="section-head fade-up">
+                <h2>📍 Contacto</h2>
+                <p class="muted">Estamos en Lippmann 5729, Barrio Ituzaingó Anexo, Córdoba.</p>
+            </div>
+
+            <div class="contact-grid">
+                <form class="contact-form reveal" action="#" method="post" novalidate>
+                    <div class="form-field">
+                        <label for="nombre">Nombre</label>
+                        <input id="nombre" name="nombre" type="text" autocomplete="name" required placeholder="Tu nombre">
+                    </div>
+                    <div class="form-field">
+                        <label for="telefono">Teléfono</label>
+                        <input id="telefono" name="telefono" type="tel" autocomplete="tel" required placeholder="Ej: 351...">
+                    </div>
+                    <div class="form-field">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" rows="4" required placeholder="Contanos qué necesitás"></textarea>
+                    </div>
+                    <button class="btn primary" type="submit">Enviar consulta</button>
+                    <p class="form-note">También podés escribirnos por WhatsApp con el botón flotante.</p>
+                </form>
+
+                <div class="map-wrapper reveal" aria-label="Mapa de ubicación">
+                    <iframe
+                        title="Ubicación PyS en Lippmann 5729, Barrio Ituzaingó Anexo"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3403.456671008625!2d-64.12079038485295!3d-31.42839998140325!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9432a93b4f6e3c6d%3A0x7d3e6c0c2a2b724!2sLippmann%205729%2C%20Barrio%20Ituzaing%C3%B3%20Anexo%2C%20C%C3%B3rdoba!5e0!3m2!1sen!2sar!4v1677864000000!5m2!1sen!2sar"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        width="100%" height="100%" style="border:0" allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+<!--FOOTER  -->
+    <footer class="footer site-footer">
+        <div class="container footer-content">
+            
+<div class="footer-left">
+    <img src="multimedia/logo.png" alt="Logo PyS" width="50" height="50">
+    <h3>PyS Pastas Artesanales</h3>
+    <p>Lippmann 5729,<br> Barrio Ituzaingó Anexo, Córdoba</p>
+
+    <div class="social-links">
+        <a href="https://www.instagram.com/pastas_pys/" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           aria-label="Síguenos en Instagram">
+           
+           <img src="multimedia/Instagram_icon.png" alt="Instagram" width="30" height="30">
+        </a>
+        </div>
+</div>
+
+            <div class="footer-links">
+                <a href="#pastas">Pastas</a>
+                <a href="#catering">Catering</a>
+                <a href="#candybar">Candy Bar</a>
+                <a href="#empanadas">Empanadas</a>
+                <a href="#galeria">Galería</a>
+                <a href="#nosotros">Nosotros</a>
+                <a href="#contacto">Contacto</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © <span id="currentYear">2025</span> PyS. Todos los derechos reservados.
+        </div>
+    </footer>
+
+
+    <a class="whatsapp-float" href="https://wa.me/5493515909541?text=Hola%20PyS%20quiero%20hacer%20una%20consulta" aria-label="Abrir chat de WhatsApp">
+        <img src="multimedia/WhatsApp.svg.webp" alt="" aria-hidden="true" width="28" height="28">
+        <span class="tooltip">Escribinos por WhatsApp</span>
+    </a>
+
+    <script>
+        // Script para el año dinámico
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+        
+        // Lógica del menú responsive y animaciones (puedes mover esto a main.js)
+        const navToggle = document.getElementById('navToggle');
+        const navMenu = document.getElementById('navMenu');
+        const siteHeader = document.querySelector('.site-header');
+
+        navToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('open');
+            navToggle.setAttribute('aria-expanded', navMenu.classList.contains('open'));
+        });
+
+        // Cierre del menú al hacer clic en un enlace
+        document.querySelectorAll('.nav-list a').forEach(link => {
+            link.addEventListener('click', () => {
+                if (navMenu.classList.contains('open')) {
+                    navMenu.classList.remove('open');
+                    navToggle.setAttribute('aria-expanded', 'false');
+                }
+            });
+        });
+
+        // Intercept Observer para animaciones (mejor mover a main.js)
+        const observerOptions = { threshold: 0.1 };
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('in');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in, .fade-up, .reveal').forEach(el => observer.observe(el));
+    </script>
+    <script src="scripts/main.js" defer></script>
+
+</body>
+</html>

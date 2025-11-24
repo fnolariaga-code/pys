@@ -1,0 +1,412 @@
+:root {
+    --bg: #ffffff;
+    --text: #1a1a1a;
+    --muted: #667085;
+    --primary: #d54b1a; /* tono cálido para pastas */
+    --primary-600: #bb3f12;
+    --accent: #f5d0b5;
+    --surface: #f7f7f7;
+    --border: #e5e7eb;
+    --radius: 12px;
+    --shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+/* Base & Reset */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+    margin: 0;
+    font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.6;
+    /* Corrección: Evita scroll horizontal innecesario */
+    width: 100%;
+    overflow-x: hidden;
+}
+
+img, video { max-width: 100%; height: auto; display: block; }
+
+/* Accesibilidad */
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.skip-link {
+    position: absolute; left: -9999px; top: 0;
+}
+.skip-link:focus {
+    left: 16px; top: 16px; background: #000; color: #fff; padding: 8px 12px; border-radius: 8px; z-index: 1000;
+}
+
+/* Containers */
+.container { 
+    width: 100%; 
+    max-width: 1100px; 
+    margin: 0 auto; 
+    padding: 0 16px; /* Espacio lateral en mobile */
+}
+
+/* ---------------------------------- */
+/* HEADER (Reescrito y unificado) */
+/* ---------------------------------- */
+
+.site-header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+    padding: 10px 0;
+}
+.header-inner {
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-area img {
+    /* Tamaño fijo y optimizado para el logo */
+    width: 50px; 
+    height: 50px;
+    border-radius: 8px;
+}
+
+.logo-area h1 {
+    font-weight: 700; 
+    font-size: 1.125rem;
+    margin: 0;
+}
+
+/* Nav Desktop */
+.nav-list {
+    display: flex; 
+    gap: 20px; 
+    list-style: none; 
+    margin: 0; 
+    padding: 0;
+}
+
+.nav-list a {
+    text-decoration: none; 
+    color: var(--text); 
+    padding: 8px 10px; 
+    border-radius: 8px;
+    font-weight: 500;
+    transition: background-color .2s;
+}
+
+.nav-list a:hover, .nav-list a.active { 
+    background: var(--surface); 
+    color: var(--primary);
+}
+
+/* Toggle (Oculto en Desktop) */
+.nav-toggle {
+    display: none; 
+    background: transparent; 
+    border: 0; 
+    padding: 8px; 
+    cursor: pointer;
+}
+.nav-toggle-bar {
+    display: block; 
+    width: 24px; 
+    height: 2px; 
+    background: var(--text); 
+    margin: 4px 0;
+    transition: transform 0.3s, opacity 0.3s;
+}
+
+/* ---------------------------------- */
+/* Nav Responsive (Lógica mejorada) */
+/* ---------------------------------- */
+@media (max-width: 900px) {
+    /* Mostrar botón de toggle y ocultar nav */
+    .nav-toggle { 
+        display: inline-block; 
+        z-index: 60; /* Asegura que esté sobre el menú desplegado */
+    }
+    
+    .nav { 
+        position: absolute; 
+        top: 100%; /* Empieza justo debajo del header */
+        right: 16px; 
+        left: 16px; 
+        background: #fff; 
+        border: 1px solid var(--border);
+        border-radius: 12px; 
+        padding: 16px; 
+        z-index: 55;
+        
+        /* Oculto por defecto */
+        transform: scale(0.98); 
+        opacity: 0; 
+        pointer-events: none; 
+        transition: opacity .3s ease, transform .3s ease; 
+        box-shadow: var(--shadow);
+    }
+    
+    .nav.open { 
+        opacity: 1; 
+        transform: scale(1); 
+        pointer-events: auto; 
+    }
+    
+    .nav-list { 
+        flex-direction: column; 
+        gap: 10px;
+        align-items: stretch; /* Estira los links para hacer clic fácil */
+    }
+
+    .nav-list a {
+        display: block;
+        padding: 12px 10px;
+        text-align: center;
+    }
+
+    .logo-area h1 {
+        font-size: 1rem;
+    }
+}
+
+
+/* ---------------------------------- */
+/* HERO SECTION */
+/* ---------------------------------- */
+.hero {
+    position: relative; min-height: 72vh; display: grid; place-items: center;
+}
+.hero-video {
+    position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+}
+.hero-overlay {
+    position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0.5), rgba(0,0,0,0.25));
+}
+.hero-content {
+    position: relative; color: #fff; text-align: center; padding: 80px 0;
+    z-index: 10;
+}
+.hero h1 { font-size: clamp(2rem, 4.5vw, 3.5rem); margin: 0 0 16px; }
+.lead { color: #f3f4f6; max-width: 720px; margin: 0 auto 30px; font-size: 1.15rem;}
+
+/* Buttons */
+.btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    padding: 12px 24px; border-radius: 10px; text-decoration: none; font-weight: 600; 
+    transition: transform .08s ease, box-shadow .2s;
+}
+.btn:active { transform: translateY(1px); }
+.btn.primary { background: var(--primary); color: #fff; box-shadow: 0 4px 12px rgba(213,75,26,0.2); }
+.btn.primary:hover { background: var(--primary-600); }
+.btn.outline { border: 2px solid #fff; color: #fff; }
+.btn.outline:hover { background: rgba(255,255,255,0.1); }
+.btn.small { padding: 8px 12px; font-size: .9rem; }
+
+/* CTA group */
+.cta { display: flex; gap: 16px; justify-content: center; }
+
+/* Sections */
+.main-content { padding-top: 32px; }
+.section { padding: 64px 0; }
+.alt-bg { background: var(--surface); }
+.section-head { margin-bottom: 32px; text-align: center; }
+.section-head h2 { font-size: clamp(1.8rem, 3vw, 2.2rem); margin: 0; }
+.muted { color: var(--muted); }
+
+/* Cards */
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+.card {
+    background: #fff; border: 1px solid var(--border); border-radius: var(--radius);
+    overflow: hidden; box-shadow: var(--shadow); transform: translateZ(0);
+}
+.card img { width: 100%; display: block; aspect-ratio: 16/10; object-fit: cover; }
+.card-body { padding: 16px; }
+.card-body h3 { margin: 0 0 8px; font-size: 1.25rem; }
+.card-foot {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 10px; border-top: 1px solid var(--border); margin-top: 12px;
+}
+.price { font-weight: 700; color: var(--primary); font-size: 1.1rem; }
+
+/* Features (Catering) */
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+.feature {
+    background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow);
+}
+.feature h3 { color: var(--primary-600); }
+.cta-center { text-align: center; margin-top: 32px; }
+
+/* Contact & Form */
+.contact-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 32px; }
+@media (max-width: 900px) {
+    .contact-grid { grid-template-columns: 1fr; }
+}
+.contact-form {
+    background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; box-shadow: var(--shadow);
+}
+.form-field { display: grid; gap: 8px; margin-bottom: 16px; }
+input, textarea {
+    width: 100%; padding: 12px; border: 1px solid var(--border); border-radius: 8px; font: inherit;
+}
+input:focus, textarea:focus { outline: 3px solid rgba(213,75,26,0.25); border-color: var(--primary); }
+.form-note { color: var(--muted); font-size: .9rem; margin-top: 10px; }
+.map-wrapper { min-height: 400px; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+.map-wrapper iframe { height: 100%; }
+
+
+/* Footer (Ajustado) */
+.site-footer { border-top: 1px solid var(--border); background: #f9f9f9; padding: 40px 0 0; }
+.footer-content {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: flex-start; 
+    flex-wrap: wrap; 
+    padding: 0 0 24px;
+    gap: 30px;
+}
+@media (max-width: 600px) {
+    .footer-content { flex-direction: column; align-items: center; text-align: center; }
+}
+.footer-left img { height: 50px; width: 50px; margin-bottom: 10px; }
+.footer-left h3 { margin: 0 0 8px; font-size: 1.2rem; }
+.footer-left p { color: var(--muted); }
+.footer-links { display: flex; flex-direction: column; gap: 10px; }
+.footer-links a { color: var(--text); text-decoration: none; transition: color .2s; }
+.footer-links a:hover { color: var(--primary); }
+.footer-bottom { 
+    text-align: center; 
+    padding: 12px; 
+    color: #666; 
+    border-top: 1px solid var(--border);
+    font-size: 0.9rem;
+}
+
+/* WhatsApp flotante */
+.whatsapp-float {
+    position: fixed; right: 18px; bottom: 18px; z-index: 60;
+    background: #25D366; color: #fff; width: 52px; height: 52px; border-radius: 50%;
+    display: grid; place-items: center; box-shadow: 0 10px 20px rgba(37, 211, 102, 0.35);
+    animation: bounceIn 0.8s ease;
+}
+/* ... (el resto del CSS de WhatsApp flotante es correcto) ... */
+.whatsapp-float:hover { transform: translateY(-2px); }
+.tooltip {
+    position: absolute; right: 60px; background: #000; color: #fff; padding: 6px 10px;
+    border-radius: 6px; font-size: .8rem; opacity: 0; pointer-events: none; transition: opacity .2s;
+    white-space: nowrap;
+}
+.whatsapp-float:hover .tooltip { opacity: 1; }
+@keyframes bounceIn {
+    0% { transform: scale(0.5); opacity: 0; }
+    80% { transform: scale(1.1); opacity: 1; }
+    100% { transform: scale(1); }
+}
+
+/* Galería */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 16px;
+}
+.gallery-grid img {
+    width: 100%;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    transition: transform .2s ease;
+    aspect-ratio: 16/10; /* Se mantiene un aspecto uniforme */
+    object-fit: cover;
+}
+.gallery-grid img:hover {
+    transform: scale(1.03);
+}
+
+/* Sobre Nosotros */
+.about-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 32px;
+    align-items: center;
+}
+.about-text p { margin-bottom: 1rem; }
+.about-image img {
+    width: 100%;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    aspect-ratio: 4/3;
+    object-fit: cover;
+}
+@media (max-width: 900px) {
+    .about-grid { grid-template-columns: 1fr; }
+}
+
+/* Pizzas: Forzar aspecto 1:1 para las fotos de pizzas */
+#pizzas .card img {
+    aspect-ratio: 1/1; 
+}
+
+/* Testimonios */
+.slider {
+    max-width: 720px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 0 16px;
+}
+.slide blockquote {
+    font-size: 1.5rem;
+    font-style: italic;
+    color: var(--primary-600);
+    margin: 0 0 10px;
+}
+.slide cite {
+    display: block;
+    font-weight: 600;
+    color: var(--muted);
+}
+
+/* Animaciones (Se mantiene la lógica, dependiente del JS) */
+.fade-in { opacity: 0; transition: opacity .6s ease; }
+.fade-in.in { opacity: 1; }
+
+.fade-up { opacity: 0; transform: translateY(12px); transition: opacity .6s ease, transform .6s ease; }
+.fade-up.in { opacity: 1; transform: translateY(0); }
+
+.reveal { opacity: 0; transform: translateY(14px) scale(0.99); transition: opacity .6s ease, transform .6s ease; }
+.reveal.in { opacity: 1; transform: translateY(0) scale(1); }
+/* Estilos para los enlaces de Redes Sociales en el Footer */
+.social-links {
+    margin-top: 15px; /* Separación de la dirección */
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.social-links a {
+    /* El enlace es solo un contenedor para el ícono */
+    display: inline-block;
+    padding: 8px; 
+    border-radius: 50%;
+    transition: background-color 0.3s ease;
+}
+
+.social-links a:hover {
+    background-color: rgba(0, 0, 0, 0.05); /* Efecto sutil al pasar el ratón */
+}
+
+.social-links img {
+    /* Ajuste del ícono */
+    width: 24px;
+    height: 24px;
+    margin: 0; /* Anula cualquier margen de imagen global */
+}
+
+/* Ajuste responsive para la parte izquierda del footer */
+@media (max-width: 600px) {
+    .footer-left {
+        /* Centrar elementos en mobile */
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
